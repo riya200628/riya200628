@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article Writer & Grammar Checker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-pen-fancy"></i> Article Writer & Grammar Checker</h1>
+            <p>Write better articles with real-time grammar and style suggestions</p>
+        </header>
+
+        <div class="main-content">
+            <div class="writing-panel">
+                <div class="toolbar">
+                    <button id="clearBtn" class="btn btn-secondary">
+                        <i class="fas fa-trash"></i> Clear
+                    </button>
+                    <button id="checkGrammarBtn" class="btn btn-primary">
+                        <i class="fas fa-spell-check"></i> Check Grammar
+                    </button>
+                    <button id="simplifyBtn" class="btn btn-accent">
+                        <i class="fas fa-lightbulb"></i> Simplify Language
+                    </button>
+                    <button id="exportBtn" class="btn btn-success">
+                        <i class="fas fa-download"></i> Export
+                    </button>
+                </div>
+
+                <div class="editor-container">
+                    <textarea 
+                        id="articleEditor" 
+                        placeholder="Start writing your article here... The app will help you with grammar, spelling, and suggest simpler language alternatives."
+                        spellcheck="false"
+                    ></textarea>
+                    <div id="highlightLayer" class="highlight-layer"></div>
+                </div>
+
+                <div class="stats-bar">
+                    <span id="wordCount">Words: 0</span>
+                    <span id="charCount">Characters: 0</span>
+                    <span id="readabilityScore">Readability: Good</span>
+                </div>
+            </div>
+
+            <div class="suggestions-panel">
+                <div class="panel-header">
+                    <h3><i class="fas fa-magic"></i> Suggestions</h3>
+                </div>
+
+                <div class="suggestion-sections">
+                    <div class="grammar-section">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Grammar Issues</h4>
+                        <div id="grammarSuggestions" class="suggestions-list">
+                            <p class="no-issues">No grammar issues found. Great job!</p>
+                        </div>
+                    </div>
+
+                    <div class="word-section">
+                        <h4><i class="fas fa-exchange-alt"></i> Word Suggestions</h4>
+                        <div id="wordSuggestions" class="suggestions-list">
+                            <p class="no-issues">Start writing to get word suggestions...</p>
+                        </div>
+                    </div>
+
+                    <div class="simplify-section">
+                        <h4><i class="fas fa-compress-alt"></i> Simplify Language</h4>
+                        <div id="simplifySuggestions" class="suggestions-list">
+                            <p class="no-issues">Complex phrases will be suggested for simplification...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="features-info">
+            <h3>Features</h3>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-spell-check"></i>
+                    <h4>Grammar Check</h4>
+                    <p>Real-time grammar and spelling correction</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-language"></i>
+                    <h4>Simple Language</h4>
+                    <p>Suggests clearer, simpler alternatives</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Readability</h4>
+                    <p>Tracks writing complexity and readability</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-download"></i>
+                    <h4>Export Options</h4>
+                    <p>Save as TXT, HTML, or Markdown</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
